@@ -1,0 +1,2 @@
+# Optional: smoother logo scaling. The game runs without it.
+Pillow
